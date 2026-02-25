@@ -1,6 +1,7 @@
 import { Composition } from "remotion";
 import { TrainingVideo } from "./TrainingVideo";
 import { DXServiceVideo } from "./DXServiceVideo";
+import { AITrainingVideo } from "./AITrainingVideo";
 
 const dxDefaultProps = {
   scenes: [
@@ -58,6 +59,14 @@ export const RemotionRoot: React.FC = () => {
           );
           return { durationInFrames: total || 900 };
         }}
+      />
+      <Composition
+        id="AITrainingVideo"
+        component={AITrainingVideo}
+        durationInFrames={3600}
+        fps={30}
+        width={1920}
+        height={1080}
       />
     </>
   );
